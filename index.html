@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veci | Suscripciones digitales con atención por WhatsApp</title>
+<meta name="description" content="Veci es un negocio colombiano de suscripciones digitales con atención, pagos y soporte por WhatsApp.">
+<style>
+:root{--tinta:#1d2b26;--suave:#52625b;--verde:#0f5c43;--crema:#fbf8f0;--linea:#ddd8c8;--sol:#f3b83f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--tinta);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+.toldo{height:18px;background:repeating-linear-gradient(90deg,var(--verde) 0 36px,var(--sol) 36px 72px)}
+.caja{max-width:980px;margin:0 auto;padding:0 22px}
+header .caja{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-top:18px;padding-bottom:18px}
+.marca{font-size:30px;font-weight:800;color:var(--verde);text-decoration:none;letter-spacing:-.5px}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+nav a{color:var(--tinta);padding:6px 0}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.12;letter-spacing:-1px;margin:0 0 18px;text-wrap:balance}
+h2{font-size:28px;line-height:1.2;margin:0 0 20px}
+h3{font-size:18px;margin:0 0 4px}
+p{margin:0 0 14px}
+a{color:var(--verde)}
+a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.inicio{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-top:44px;padding-bottom:64px}
+.inicio>div p{font-size:19px;color:var(--suave);max-width:34em}
+.boton{display:inline-block;margin-top:8px;background:var(--verde);color:#fff;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:8px}
+.boton:hover{background:#0a4632}
+.chat{margin:0;background:#e9e4d5;border-radius:14px;padding:20px}
+.chat p{font-size:16px;line-height:1.45;width:fit-content;max-width:88%;padding:9px 13px;border-radius:10px;background:#fff;margin:0 0 10px}
+.chat .cliente{margin-left:auto;background:#cfe8d5}
+.chat figcaption{font-size:14px;color:var(--suave);margin-top:14px}
+section{padding:52px 0;border-top:1px solid var(--linea)}
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:26px 44px}
+.lista p{margin:0;color:var(--suave)}
+.nota{margin:30px 0 0;font-size:16px;color:var(--suave)}
+.contacto{background:var(--verde);color:#fff;border:0}
+.contacto a{color:#fff}
+dl{margin:0;display:grid;grid-template-columns:200px 1fr;gap:12px 24px}
+dt{color:#c9e0d6}
+dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.texto>*{max-width:44em}
+.texto h3{margin-top:24px}
+.texto ul{margin:0 0 14px;padding-left:22px}
+footer{padding:26px 0;border-top:1px solid var(--linea);font-size:15px;color:var(--suave)}
+@media(max-width:760px){
+ .inicio{grid-template-columns:minmax(0,1fr);gap:34px;padding-top:26px;padding-bottom:48px}
+ .lista{grid-template-columns:1fr}
+ dl{grid-template-columns:1fr;gap:0}
+ dd{margin-bottom:14px}
+}
+</style>
+</head>
+<body>
+<div class="toldo"></div>
+<header><div class="caja">
+  <a class="marca" href="#inicio">Veci</a>
+  <nav aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><a href="#privacidad">Privacidad</a></nav>
+</div></header>
+
+<main>
+<div class="caja inicio" id="inicio">
+  <div>
+    <h1>Tus suscripciones digitales, con atención por WhatsApp</h1>
+    <p>Vendemos acceso a cuentas y perfiles de plataformas de entretenimiento y aplicaciones. Preguntas, pagas y recibes soporte en el mismo chat.</p>
+    <a class="boton" href="https://wa.me/573219531752">Escribir por WhatsApp</a>
+  </div>
+  <figure class="chat">
+    <p class="cliente">Hola, ya hice el pago. Te mando el comprobante</p>
+    <p>Hola veci. Ya lo recibimos, lo revisamos y te confirmamos.</p>
+    <p class="cliente">soporte</p>
+    <p>Claro veci. Ya te atiende una persona.</p>
+    <figcaption>Conversación de ejemplo</figcaption>
+  </figure>
+</div>
+
+<section id="servicios"><div class="caja">
+  <h2>Qué hacemos</h2>
+  <div class="lista">
+    <div><h3>Venta de suscripciones</h3><p>Te contamos por chat qué opciones hay disponibles, cuánto valen y cuánto duran.</p></div>
+    <div><h3>Control de pagos</h3><p>Envías la foto de tu comprobante y una persona verifica el pago antes de confirmarlo.</p></div>
+    <div><h3>Fechas de corte</h3><p>Llevamos el registro de cuándo empieza y cuándo termina tu servicio.</p></div>
+    <div><h3>Soporte con una persona</h3><p>Un asistente automático responde primero. Escribe “soporte” y te atiende una persona.</p></div>
+  </div>
+  <p class="nota">Veci es un negocio independiente. No representa a las plataformas ni a las aplicaciones, ni está afiliado a ellas.</p>
+</div></section>
+
+<section class="contacto" id="contacto"><div class="caja">
+  <h2>Contacto</h2>
+  <dl>
+    <!-- ====== CAMBIA SOLO LOS TEXTOS QUE ESTÁN ENTRE [CORCHETES] ====== -->
+    <dt>Nombre comercial</dt><dd>Veci</dd>
+    <dt>Responsable</dt><dd>CAMILO ANDRES OLIVEROS CHACON</dd>
+    <dt>Dirección</dt><dd>CL 6 # 4 - 64 CEN</dd>
+    <dt>Ciudad</dt><dd>Altamira (Huila), Colombia</dd>
+    <dt>Correo</dt><dd>camilooliveros1@gmail.com</dd>
+    <!-- ====== HASTA AQUÍ ====== -->
+    <dt>3219531752</dt><dd><a href="tel:+573219531752">+57 321 953 1752</a></dd>
+  </dl>
+</div></section>
+
+<section id="privacidad"><div class="caja texto">
+  <h2>Política de privacidad</h2>
+  <p>El responsable de tus datos es la persona que aparece en <a href="#contacto">Contacto</a>, bajo el nombre comercial Veci. Tratamos los datos según la Ley 1581 de 2012 de Colombia.</p>
+  <h3>Qué datos recibimos</h3>
+  <ul>
+    <li>Tu número de teléfono y tu nombre de WhatsApp.</li>
+    <li>Los mensajes que nos envías.</li>
+    <li>Las imágenes de tus comprobantes de pago y los datos que contienen.</li>
+    <li>El tipo de servicio que compras y sus fechas de pago y corte.</li>
+  </ul>
+  <h3>Para qué los usamos</h3>
+  <p>Para responderte, verificar tus pagos, prestarte el servicio, avisarte de vencimientos y darte soporte. También podemos usar conversaciones sin datos personales para mejorar las respuestas del asistente automático.</p>
+  <h3>Con quién se comparten</h3>
+  <p>No vendemos tus datos. Los mensajes pasan por WhatsApp, que es de Meta, y podemos usar proveedores de tecnología para automatizar las respuestas y guardar los registros. Algunos pueden tener servidores fuera de Colombia. También entregamos datos cuando una autoridad lo exige por ley.</p>
+  <h3>Cuánto tiempo los guardamos</h3>
+  <p>Mientras seas cliente y durante el tiempo necesario para atender reclamos o cumplir obligaciones legales. Después los eliminamos.</p>
+  <h3>Tus derechos</h3>
+  <p>Puedes pedir conocer, actualizar, corregir o eliminar tus datos, y retirar tu autorización. Escríbenos por WhatsApp o al correo de la sección Contacto. Respondemos las consultas en máximo 10 días hábiles y los reclamos en máximo 15 días hábiles. Si no quedas conforme, puedes acudir a la Superintendencia de Industria y Comercio.</p>
+  <p>Esta página no usa cookies ni formularios. Política vigente desde el 21 de diciembre de 2026.</p>
+</div></section>
+</main>
+<footer><div class="caja">Veci, Colombia. <a href="#contacto">Contacto</a> y <a href="#privacidad">política de privacidad</a>.</div></footer>
+</body>
+</html>
